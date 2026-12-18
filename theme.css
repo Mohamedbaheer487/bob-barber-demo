@@ -1,0 +1,10 @@
+
+:root{--bg:#ecebe8;--fg:#161514;--muted:#6c6a66;--card:#fff;--line:#d9d6d1;--soft:#f6e3da;--acc:#cf5a2c;--acc-ink:#fff;--acc2:#cf5a2c;--navbg:rgba(236,235,232,.9);
+--hf:Anton,Impact,sans-serif;--bf:Inter,system-ui,sans-serif;--hw:400;--tt:uppercase;--ls:.005em;--h1:clamp(58px,8.6vw,124px);--h2:clamp(42px,5.6vw,80px);--mr:20px;--cr:14px;--cr2:20px;--br:10px;--lr:12px;--em:normal;
+--sbg:#161514;--sfg:#f1efe9;--bkbg:#161514;--bkfg:#f1efe9;--bkmut:#a9a49b;--fmbg:#ecebe8}
+body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.05'/%3E%3C/svg%3E")}
+h1 em,h2 em{font-family:'Permanent Marker',cursive;text-transform:none;color:#cf5a2c;font-size:.86em}
+h1,h2{line-height:.95}.strip div{font-size:30px}.strip i{color:#cf5a2c;opacity:1}
+.hmedia{transform:rotate(-1.5deg);border-radius:20px}.ci{height:300px}.reels{--rc:2;max-width:760px}
+.book h2 em{color:#ff7a45}
+html[lang=ar] h1 em,html[lang=ar] h2 em{font-family:"IBM Plex Sans Arabic";font-weight:700}
